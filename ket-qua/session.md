@@ -40,9 +40,10 @@ s04f55
 
 ## Thanh vien
 
-| Bi danh | MSSV | Email |
-| --- | --- | --- |
-| Hau | 2A202603282 | anhhau873@gmail.com |
-| Luc | 2A202603287 | lucpd16 |
-| Luong | 2A202603302 | luww369@gmail.com |
-| Minh | 2A202603330 | lto7777777 |
+| Bi danh | MSSV | Email | GitHub |
+| --- | --- | --- | --- |
+| Hau | 2A202603282 | anhhau873@gmail.com | DoanAnhHau |
+| Luc | 2A202603287 | lucpd16 | lucpd16 |
+| Luong | 2A202603302 | luww369@gmail.com | luw369 |
+| Minh | 2A202603330 | lto7777777 | lto7777777 |
+| Tho | 2A202603299 | | (reviewer) |

@@ -2,7 +2,7 @@
 
 ## Quyet dinh: RELEASE
 
-## Nguoi ky: Minh (QA lead)
+## Nguoi ky: Tho (Reviewer)
 
 ## Can cu
 
