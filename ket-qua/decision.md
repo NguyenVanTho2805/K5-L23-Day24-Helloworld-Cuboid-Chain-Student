@@ -2,7 +2,7 @@
 
 ## Quyet dinh: RELEASE
 
-## Nguoi ky: Tho (Reviewer)
+## Nguoi ky: Tho (Gold lead)
 
 ## Can cu
 

@@ -13,6 +13,6 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s02f22,5,Pedestrian,Luc,Luong,3,E3,chinh,co,PL,V2 K2 E3,co
 2,L2,s02f32,4,Cyclist,Luc,Luong,3,E2,chinh,co,T,V2 K2 E2,co
 2,L2,s02f52,5,Cyclist,Luc,Luong,3,E6,chinh,co,K1,V2 K2 E6,co
-2,L3,s03f04,3,Car,Luong,Hau,2,E1,nang,co,PL,V2 K1 E1,co
-2,L4,s04f35,2,Car,Minh,Luc,2,E3,chinh,co,T,V2 K1 E3,co
-2,L4,s04f55,3,Car,Minh,Luc,2,E3,chinh,co,PL,V2 K1 E3,khong
+2,L3,s03f04,3,Car,Luong,Tho,2,E1,nang,co,PL,V2 K1 E1,co
+2,L4,s04f35,2,Car,Minh,Hau,2,E3,chinh,co,T,V2 K1 E3,co
+2,L4,s04f55,3,Car,Minh,Hau,2,E3,chinh,co,PL,V2 K1 E3,khong

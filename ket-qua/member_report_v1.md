@@ -10,6 +10,7 @@ Nguon: audit_log_r2.csv (17 dong)
 | Luc | T (L2) | 6 | 5 | 11 |
 | Luong | T (L3) | 1 | 0 | 1 |
 | Minh | T (L4) | 2 | 0 | 2 |
+| Tho | K1 (L4), K2 (L3) | 1 | 0 | 1 |
 
 ## Ket qua cai thien
 
@@ -19,10 +20,11 @@ Nguon: audit_log_r2.csv (17 dong)
 | Luc | So E2 cua Luc | 1 | 2 | giam >= 50% | -2.00 |
 | Luong | So E3 cua Luong | 4 | 0 | giam >= 50% | 1.00 |
 | Minh | So E6 cua Minh | 3 | 0 | giam >= 50% | 1.00 |
+| Tho | So E7 cua Tho | 2 | 0 | giam >= 50% | 1.00 |
 
-Trung binh ti le dat: (1.00 + -2.00 + 1.00 + 1.00) / 4 = 0.25
+Trung binh ti le dat: (1.00 + -2.00 + 1.00 + 1.00 + 1.00) / 5 = 0.40
 
-Diem cai thien = 7 x 0.25 = 1.75 / 7
+Diem cai thien = 7 x 0.40 = 2.80 / 7
 
 ## Ket luan co so
 

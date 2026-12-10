@@ -46,4 +46,4 @@ s04f55
 | Luc | 2A202603287 | lucpd16 | lucpd16 |
 | Luong | 2A202603302 | luww369@gmail.com | luw369 |
 | Minh | 2A202603330 | lto7777777 | lto7777777 |
-| Tho | 2A202603299 | | (reviewer) |
+| Tho | 2A202603299 | | NguyenVanTho2805 |
