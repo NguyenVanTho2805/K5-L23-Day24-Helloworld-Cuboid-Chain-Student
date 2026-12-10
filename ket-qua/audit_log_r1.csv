@@ -1,0 +1,63 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f05,4,Truck,Hau,Luc,2,E6,chinh,co,T,K1 phat hien E6 o Truck
+1,L1,s01f05,7,Bus,Hau,Luc,2,E3,chinh,co,PL,K1 phat hien E3 o Bus
+1,L1,s01f12,4,Truck,Hau,Luc,2,E3,chinh,co,T,K1 phat hien E3 o Truck
+1,L1,s01f20,1,Car,Hau,Luc,2,E4,nang,co,PL,K1 phat hien E4 o Car
+1,L1,s01f20,4,Car,Hau,Luc,2,E7,chinh,khong,PL,K1 phat hien E7 o Car
+1,L1,s01f20,5,Pedestrian,Hau,Luc,2,E4,nang,co,T,K1 phat hien E4 o Pedestrian
+1,L1,s01f20,7,Car,Hau,Luc,2,E7,chinh,co,T,K1 phat hien E7 o Car
+1,L1,s01f30,7,Truck,Hau,Luc,2,E6,chinh,co,T,K1 phat hien E6 o Truck
+1,L1,s01f40,4,Pedestrian,Hau,Luc,2,E2,chinh,co,T,K1 phat hien E2 o Pedestrian
+1,L1,s01f50,2,Car,Hau,Luc,2,E4,nang,khong,T,K1 phat hien E4 o Car
+1,L1,s01f50,6,Car,Hau,Luc,2,E2,chinh,co,PL,K1 phat hien E2 o Car
+1,L1,s01f50,8,Car,Hau,Luc,2,E6,chinh,khong,T,K1 phat hien E6 o Car
+1,L1,s01f05,2,Car,Hau,Luong,3,E8,nhe,co,PL,K2 kiem lai E8
+1,L1,s01f30,5,Pedestrian,Hau,Luong,3,E7,chinh,co,PL,K2 kiem lai E7
+1,L1,s01f30,7,Bus,Hau,Luong,3,E7,chinh,co,PL,K2 kiem lai E7
+1,L2,s02f03,1,Car,Luc,Luong,2,E7,chinh,khong,PL,K1 phat hien E7 o Car
+1,L2,s02f03,3,Car,Luc,Luong,2,E3,chinh,khong,T,K1 phat hien E3 o Car
+1,L2,s02f03,5,Pedestrian,Luc,Luong,2,E4,nang,co,T,K1 phat hien E4 o Pedestrian
+1,L2,s02f12,5,Car,Luc,Luong,2,E6,chinh,co,PL,K1 phat hien E6 o Car
+1,L2,s02f12,7,Car,Luc,Luong,2,E7,chinh,khong,T,K1 phat hien E7 o Car
+1,L2,s02f22,6,Truck,Luc,Luong,2,E3,chinh,co,PL,K1 phat hien E3 o Truck
+1,L2,s02f32,4,Cyclist,Luc,Luong,2,E6,chinh,co,PL,K1 phat hien E6 o Cyclist
+1,L2,s02f42,3,Cyclist,Luc,Luong,2,E6,chinh,co,T,K1 phat hien E6 o Cyclist
+1,L2,s02f42,4,Pedestrian,Luc,Luong,2,E3,chinh,co,T,K1 phat hien E3 o Pedestrian
+1,L2,s02f22,6,Car,Luc,Minh,3,E7,chinh,co,PL,K2 kiem lai E7
+1,L2,s02f32,6,Pedestrian,Luc,Minh,3,E4,nang,co,K1,K2 kiem lai E4
+1,L2,s02f52,4,Truck,Luc,Minh,3,E8,nhe,co,K1,K2 kiem lai E8
+1,L2,s02f52,7,Pedestrian,Luc,Minh,3,E6,chinh,co,K1,K2 kiem lai E6
+1,L2,s02f52,8,Car,Luc,Minh,3,E2,chinh,co,PL,K2 kiem lai E2
+1,L3,s03f04,4,Truck,Luong,Minh,2,E1,nang,co,PL,K1 phat hien E1 o Truck
+1,L3,s03f04,5,Cyclist,Luong,Minh,2,E3,chinh,co,T,K1 phat hien E3 o Cyclist
+1,L3,s03f14,1,Car,Luong,Minh,2,E4,nang,co,T,K1 phat hien E4 o Car
+1,L3,s03f14,5,Truck,Luong,Minh,2,E6,chinh,co,T,K1 phat hien E6 o Truck
+1,L3,s03f24,3,Car,Luong,Minh,2,E3,chinh,co,T,K1 phat hien E3 o Car
+1,L3,s03f34,3,Cyclist,Luong,Minh,2,E6,chinh,co,T,K1 phat hien E6 o Cyclist
+1,L3,s03f34,5,Pedestrian,Luong,Minh,2,E1,nang,khong,T,K1 phat hien E1 o Pedestrian
+1,L3,s03f34,6,Pedestrian,Luong,Minh,2,E2,chinh,co,T,K1 phat hien E2 o Pedestrian
+1,L3,s03f34,7,Bus,Luong,Minh,2,E6,chinh,co,T,K1 phat hien E6 o Bus
+1,L3,s03f40,4,Pedestrian,Luong,Minh,2,E2,chinh,khong,T,K1 phat hien E2 o Pedestrian
+1,L3,s03f48,1,Car,Luong,Minh,2,E4,nang,co,T,K1 phat hien E4 o Car
+1,L3,s03f48,6,Car,Luong,Minh,2,E3,chinh,co,PL,K1 phat hien E3 o Car
+1,L3,s03f48,7,Pedestrian,Luong,Minh,2,E3,chinh,co,PL,K1 phat hien E3 o Pedestrian
+1,L3,s03f04,4,Truck,Luong,Hau,3,E7,chinh,co,PL,K2 kiem lai E7
+1,L3,s03f14,6,Car,Luong,Hau,3,E6,chinh,co,T,K2 kiem lai E6
+1,L3,s03f24,4,Car,Luong,Hau,3,E8,nhe,co,T,K2 kiem lai E8
+1,L3,s03f40,1,Car,Luong,Hau,3,E4,nang,co,PL,K2 kiem lai E4
+1,L3,s03f40,2,Car,Luong,Hau,3,E4,nang,co,T,K2 kiem lai E4
+1,L3,s03f40,3,Cyclist,Luong,Hau,3,E7,chinh,co,K1,K2 kiem lai E7
+1,L4,s04f15,4,Truck,Minh,Hau,2,E1,nang,co,T,K1 phat hien E1 o Truck
+1,L4,s04f15,6,Truck,Minh,Hau,2,E4,nang,co,T,K1 phat hien E4 o Truck
+1,L4,s04f25,1,Truck,Minh,Hau,2,E4,nang,co,T,K1 phat hien E4 o Truck
+1,L4,s04f25,4,Car,Minh,Hau,2,E7,chinh,co,PL,K1 phat hien E7 o Car
+1,L4,s04f35,2,Car,Minh,Hau,2,E3,chinh,co,T,K1 phat hien E3 o Car
+1,L4,s04f35,3,Cyclist,Minh,Hau,2,E7,chinh,co,PL,K1 phat hien E7 o Cyclist
+1,L4,s04f35,7,Bus,Minh,Hau,2,E3,chinh,khong,T,K1 phat hien E3 o Bus
+1,L4,s04f45,4,Pedestrian,Minh,Hau,2,E6,chinh,co,PL,K1 phat hien E6 o Pedestrian
+1,L4,s04f55,3,Car,Minh,Hau,2,E1,nang,co,PL,K1 phat hien E1 o Car
+1,L4,s04f55,7,Pedestrian,Minh,Hau,2,E4,nang,co,T,K1 phat hien E4 o Pedestrian
+1,L4,s04f15,5,Truck,Minh,Luc,3,E8,nhe,co,K1,K2 kiem lai E8
+1,L4,s04f25,4,Car,Minh,Luc,3,E6,chinh,co,K1,K2 kiem lai E6
+1,L4,s04f35,4,Cyclist,Minh,Luc,3,E6,chinh,co,PL,K2 kiem lai E6
+1,L4,s04f55,2,Car,Minh,Luc,3,E7,chinh,co,PL,K2 kiem lai E7

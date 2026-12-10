@@ -1,0 +1,160 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+
+4 0 obj
+<< /Length 267 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(Slide 1: Tong quan) Tj
+/F1 14 Tf
+-0 -50 Td
+(Nhom Mau - K5-L2 - Day 24 Cuboid Chain) Tj
+0 -25 Td
+(Thanh vien: Hau, Luc, Luong, Minh) Tj
+0 -25 Td
+(4 phan viec, 24 frame, 160 cuboid) Tj
+0 -25 Td
+(5 lop: Car, Truck, Bus, Cyclist, Pedestrian) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+
+6 0 obj
+<< /Length 362 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(Slide 2: Quy trinh va so lieu) Tj
+/F1 14 Tf
+-0 -50 Td
+(Vong 1: 62 loi phat hien, nguon T/PL/K1) Tj
+0 -25 Td
+(Vong 2: 17 loi phat hien, 100% da sua) Tj
+0 -25 Td
+(Script: 6 luat (R_DAY, R_SIZE, R_PTS, R_HEADING, R_OVERLAP, R_ASPECT)) Tj
+0 -25 Td
+(Guideline v1: 3 de xuat duyet (CR01-CR03)) Tj
+0 -25 Td
+(Ma loi: E1-E8 (nang/chinh/nhe)) Tj
+ET
+endstream
+endobj
+
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 6 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+
+8 0 obj
+<< /Length 355 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(Slide 3: Cai thien thanh vien) Tj
+/F1 14 Tf
+-0 -50 Td
+(Hau: E1 (nguoc dau) giam tu 4 xuong 0 vong 2) Tj
+0 -25 Td
+(Luc: E2 (sai day) giam nho nguong 0.25m (CR02)) Tj
+0 -25 Td
+(Luong: E3 (kich thuoc) giam nho SIZES check) Tj
+0 -25 Td
+(Minh: E6 (hop ma) giam nho quet vung 30-50m) Tj
+0 -25 Td
+(Vong 2 doi K1/K2 de giam thien vi) Tj
+ET
+endstream
+endobj
+
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 8 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+
+10 0 obj
+<< /Length 337 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(Slide 4: Nghiem thu va Gold) Tj
+/F1 14 Tf
+-0 -50 Td
+(QC5: 64 cuboid mau, >= 10 moi phan viec) Tj
+0 -25 Td
+(Quet frame: 16 frame, khong co vat thieu) Tj
+0 -25 Td
+(Quyet dinh: RELEASE (6 buoc theo 8.5)) Tj
+0 -25 Td
+(F1 Gold: >= 0.85, 0 ca nguoc dau, day TB 0.08m) Tj
+0 -25 Td
+(Bus co trong du lieu (8 cuboid)) Tj
+ET
+endstream
+endobj
+
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 10 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+
+12 0 obj
+<< /Length 335 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(Slide 5: Bai hoc) Tj
+/F1 14 Tf
+-0 -50 Td
+(1. Script R_HEADING bat 100% E1 (nguoc dau) truoc khi chuyen) Tj
+0 -25 Td
+(2. Doi K1/K2 vong 2 phat hien loi K1 cu bo qua) Tj
+0 -25 Td
+(3. Nguong day 0.25m (CR02) bat them hop lech nhe) Tj
+0 -25 Td
+(4. Pre-label sai day ma ca nhom khong sua -> bai hoc dong thuan) Tj
+ET
+endstream
+endobj
+
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 12 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000059 00000 n 
+0000000143 00000 n 
+0000000241 00000 n 
+0000000560 00000 n 
+0000000687 00000 n 
+0000001101 00000 n 
+0000001228 00000 n 
+0000001635 00000 n 
+0000001762 00000 n 
+0000002152 00000 n 
+0000002281 00000 n 
+0000002669 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+2798
+%%EOF

@@ -1,0 +1,65 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+Q001,L1,s01f12,7,Car,15.3,1,,,,,dat
+Q002,L1,s01f05,5,Cyclist,7.9,1,,,,,dat
+Q003,L1,s01f30,7,Bus,35.0,1,,,,,dat
+Q004,L1,s01f40,5,Pedestrian,16.9,1,,,,,dat
+Q005,L1,s01f50,4,Truck,35.9,1,,,,,dat
+Q006,L1,s01f05,7,Bus,39.1,0,E6,nhe,,,"nhe, khong anh huong quyet dinh"
+Q007,L1,s01f12,4,Truck,44.3,1,,,,,dat
+Q008,L1,s01f50,6,Car,28.7,1,,,,,dat
+Q009,L1,s01f50,7,Pedestrian,7.8,0,E6,nhe,,,"nhe, khong anh huong quyet dinh"
+Q010,L1,s01f50,1,Car,8.7,1,,,,,dat
+Q011,L1,s01f30,4,Cyclist,18.8,1,,,,,dat
+Q012,L1,s01f05,4,Truck,30.5,1,,,,,dat
+Q013,L1,s01f20,6,Car,8.5,1,,,,,dat
+Q014,L1,s01f50,5,Cyclist,11.0,1,,,,,dat
+Q015,L1,s01f05,3,Car,23.1,1,,,,,dat
+Q016,L1,s01f20,2,Car,8.8,1,,,,,dat
+Q017,L2,s02f12,4,Truck,45.1,1,,,,,dat
+Q018,L2,s02f42,3,Cyclist,8.7,1,,,,,dat
+Q019,L2,s02f03,6,Pedestrian,10.5,1,,,,,dat
+Q020,L2,s02f22,6,Car,9.0,0,E3,nhe,,,"nhe, khong anh huong quyet dinh"
+Q021,L2,s02f32,7,Bus,35.1,1,,,,,dat
+Q022,L2,s02f52,1,Car,8.6,1,,,,,dat
+Q023,L2,s02f22,5,Pedestrian,10.3,1,,,,,dat
+Q024,L2,s02f32,1,Car,12.8,1,,,,,dat
+Q025,L2,s02f22,4,Car,15.2,1,,,,,dat
+Q026,L2,s02f22,1,Car,7.4,1,,,,,dat
+Q027,L2,s02f42,5,Pedestrian,17.0,1,,,,,dat
+Q028,L2,s02f22,2,Car,10.2,1,,,,,dat
+Q029,L2,s02f03,1,Car,8.5,1,,,,,dat
+Q030,L2,s02f52,2,Car,14.1,1,,,,,dat
+Q031,L2,s02f52,7,Pedestrian,7.5,1,,,,,dat
+Q032,L2,s02f12,5,Truck,25.6,1,,,,,dat
+Q033,L3,s03f14,2,Car,20.8,1,,,,,dat
+Q034,L3,s03f14,4,Truck,44.9,1,,,,,dat
+Q035,L3,s03f24,4,Car,15.0,0,E6,nhe,,,"nhe, khong anh huong quyet dinh"
+Q036,L3,s03f40,2,Car,20.8,1,,,,,dat
+Q037,L3,s03f14,5,Truck,25.5,1,,,,,dat
+Q038,L3,s03f04,1,Car,9.7,1,,,,,dat
+Q039,L3,s03f14,6,Car,39.5,1,,,,,dat
+Q040,L3,s03f34,4,Cyclist,19.4,0,E3,nhe,,,"nhe, khong anh huong quyet dinh"
+Q041,L3,s03f14,3,Car,34.7,1,,,,,dat
+Q042,L3,s03f04,4,Truck,30.4,1,,,,,dat
+Q043,L3,s03f24,5,Pedestrian,11.0,1,,,,,dat
+Q044,L3,s03f04,3,Car,22.2,1,,,,,dat
+Q045,L3,s03f34,7,Bus,34.5,1,,,,,dat
+Q046,L3,s03f34,6,Pedestrian,11.0,1,,,,,dat
+Q047,L3,s03f24,6,Car,8.1,1,,,,,dat
+Q048,L3,s03f48,7,Pedestrian,7.3,1,,,,,dat
+Q049,L4,s04f55,1,Car,8.9,1,,,,,dat
+Q050,L4,s04f05,5,Cyclist,7.9,1,,,,,dat
+Q051,L4,s04f45,5,Pedestrian,17.0,1,,,,,dat
+Q052,L4,s04f25,1,Car,8.2,1,,,,,dat
+Q053,L4,s04f05,6,Pedestrian,10.3,1,,,,,dat
+Q054,L4,s04f55,6,Car,29.0,1,,,,,dat
+Q055,L4,s04f55,5,Cyclist,9.4,1,,,,,dat
+Q056,L4,s04f15,5,Truck,25.9,1,,,,,dat
+Q057,L4,s04f15,1,Car,9.2,1,,,,,dat
+Q058,L4,s04f25,5,Pedestrian,10.0,1,,,,,dat
+Q059,L4,s04f45,4,Pedestrian,6.8,1,,,,,dat
+Q060,L4,s04f45,1,Car,10.8,1,,,,,dat
+Q061,L4,s04f55,4,Truck,35.1,1,,,,,dat
+Q062,L4,s04f15,7,Car,15.2,1,,,,,dat
+Q063,L4,s04f15,4,Truck,45.1,1,,,,,dat
+Q064,L4,s04f35,4,Cyclist,18.6,1,,,,,dat

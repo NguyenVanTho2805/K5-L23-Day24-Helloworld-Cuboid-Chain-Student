@@ -1,0 +1,5 @@
+lat,frames,T,K1,K2
+L1,s01f05 s01f12 s01f20 s01f30 s01f40 s01f50,Hau,Luc,Luong
+L2,s02f03 s02f12 s02f22 s02f32 s02f42 s02f52,Luc,Luong,Minh
+L3,s03f04 s03f14 s03f24 s03f34 s03f40 s03f48,Luong,Minh,Hau
+L4,s04f05 s04f15 s04f25 s04f35 s04f45 s04f55,Minh,Hau,Luc

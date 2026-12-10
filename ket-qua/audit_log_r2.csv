@@ -1,0 +1,18 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f20,5,Pedestrian,Hau,Luong,2,E3,chinh,co,T,V2 K1 E3,co
+2,L1,s01f30,5,Pedestrian,Hau,Luong,2,E1,nang,co,PL,V2 K1 E1,co
+2,L1,s01f30,7,Bus,Hau,Luc,3,E6,chinh,co,T,V2 K2 E6,co
+2,L2,s02f12,1,Car,Luc,Minh,2,E6,chinh,co,T,V2 K1 E6,khong
+2,L2,s02f12,2,Car,Luc,Minh,2,E1,nang,co,PL,V2 K1 E1,khong
+2,L2,s02f32,2,Car,Luc,Minh,2,E6,chinh,co,T,V2 K1 E6,co
+2,L2,s02f32,4,Cyclist,Luc,Minh,2,E6,chinh,co,PL,V2 K1 E6,co
+2,L2,s02f42,5,Pedestrian,Luc,Minh,2,E2,chinh,co,PL,V2 K1 E2,co
+2,L2,s02f52,5,Cyclist,Luc,Minh,2,E1,nang,co,PL,V2 K1 E1,co
+2,L2,s02f03,5,Cyclist,Luc,Luong,3,E6,chinh,co,PL,V2 K2 E6,co
+2,L2,s02f12,4,Truck,Luc,Luong,3,E6,chinh,co,T,V2 K2 E6,co
+2,L2,s02f22,5,Pedestrian,Luc,Luong,3,E3,chinh,co,PL,V2 K2 E3,co
+2,L2,s02f32,4,Cyclist,Luc,Luong,3,E2,chinh,co,T,V2 K2 E2,co
+2,L2,s02f52,5,Cyclist,Luc,Luong,3,E6,chinh,co,K1,V2 K2 E6,co
+2,L3,s03f04,3,Car,Luong,Hau,2,E1,nang,co,PL,V2 K1 E1,co
+2,L4,s04f35,2,Car,Minh,Luc,2,E3,chinh,co,T,V2 K1 E3,co
+2,L4,s04f55,3,Car,Minh,Luc,2,E3,chinh,co,PL,V2 K1 E3,khong

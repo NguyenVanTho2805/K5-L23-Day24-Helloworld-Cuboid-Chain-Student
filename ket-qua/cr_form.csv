@@ -1,0 +1,5 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+CR01,R04,s01f12 #6,"R04: Huong dau hop chi ve phia dau xe/nguoi, goc lech <= 90 do","Khi hop co goc lech > 90 do so voi huong di chuyen, danh ma E1 muc nang (nguoc dau)","E1 xuat hien 4 lan trong audit_log_r1 (3 T, 1 PL), 2 ca la nguoc dau 180 do",da_duyet,Hau
+CR02,R02,s02f22 #2,R02: Chenh lech day <= 0.30 m so voi mat dat,"Khi day hop lech > 0.25 m so voi mat dat, danh ma E2 muc chinh","3 hop co day lech 0.26-0.29 m khong bi co o nguong 0.30 m, giam con 0.25 m",da_duyet,Luc
+CR03,R06,s03f14 #1 va #2,Khong co quy tac kiem chong cheo,"Khi hai hop cung frame co BEV-IoU > 0.1, danh co E7 de kiem lai","1 ca 2 hop Car chong 15% BEV-IoU tai s03f14, K1 da dich box 2",da_duyet,Luong
+CR04,R05,s04f25 #4,R05: Toi thieu 5 diem LiDAR trong hop,"Khi Pedestrian xa >30 m, ha nguong xuong 3 diem",Pedestrian o 35 m co 4 diem nhung hop dung theo camera,tu_choi,Minh
