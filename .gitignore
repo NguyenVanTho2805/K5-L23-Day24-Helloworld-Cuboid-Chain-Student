@@ -6,6 +6,7 @@
 /results/
 /.venv/
 __pycache__/
+.claude/
 .DS_Store
 .env
 .env.*
